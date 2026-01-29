@@ -1,0 +1,32 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: ef39c020b1a9211e720db8bd1b779eea
+      size: 1123
+    outs:
+    - path: download
+      hash: md5
+      md5: 42cc821255f52e12e240b3607587bb58.dir
+      size: 2544074
+      nfiles: 1
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download
+      hash: md5
+      md5: 4a118582747e8fd8de8f4b73c3e19225.dir
+      size: 133439000
+      nfiles: 285
+    - path: stages/02_build.py
+      hash: md5
+      md5: 077e939df83c1e824dfe362c05ca8487
+      size: 2106
+    outs:
+    - path: brick/multimodal_ld50.parquet
+      hash: md5
+      md5: 3d83ca12adb4d7319252a5010657f517
+      size: 27001

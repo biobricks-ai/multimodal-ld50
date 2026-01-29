@@ -1,0 +1,17 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Multimodal Dataset for LD50 Toxicity Prediction of Small Molecules",
+    "description": "A multimodal dataset for LD50 toxicity prediction containing 14,874 records with chemical identifiers (SMILES), 2D/3D descriptors, and experimental toxicity data.",
+    "url": "https://zenodo.org/records/15800696",
+    "identifier": "zenodo:15800696",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+    },
+    "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://zenodo.org/records/15800696"
+    }
+}
